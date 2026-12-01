@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:59:44.224Z",
+  "generatedAt": "2026-12-01T23:56:36.012Z",
   "symbols": [
     {
       "symbol": "AAPL",
@@ -76,7 +76,7 @@
       "file": "AIR.PA.json",
       "adjustedAvailable": true,
       "firstMonth": "2005-02",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "ALV.DE",
@@ -373,7 +373,7 @@
       "file": "DE.json",
       "adjustedAvailable": true,
       "firstMonth": "1999-12",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "DIA",
@@ -450,7 +450,7 @@
       "file": "EUNA.DE.json",
       "adjustedAvailable": true,
       "firstMonth": "2018-01",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "EUNL.DE",
@@ -494,7 +494,7 @@
       "file": "F.json",
       "adjustedAvailable": true,
       "firstMonth": "1999-12",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "GE",
@@ -527,7 +527,7 @@
       "file": "GM.json",
       "adjustedAvailable": true,
       "firstMonth": "2010-12",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "GOOGL",
@@ -813,7 +813,7 @@
       "file": "LMT.json",
       "adjustedAvailable": true,
       "firstMonth": "1999-12",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "MA",
@@ -846,7 +846,7 @@
       "file": "MC.PA.json",
       "adjustedAvailable": true,
       "firstMonth": "2005-02",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "MCD",
@@ -901,7 +901,7 @@
       "file": "MRNA.json",
       "adjustedAvailable": true,
       "firstMonth": "2019-01",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "MS",
@@ -934,7 +934,7 @@
       "file": "MU.json",
       "adjustedAvailable": true,
       "firstMonth": "1999-12",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "MWRD.MI",
@@ -1121,7 +1121,7 @@
       "file": "RTX.json",
       "adjustedAvailable": true,
       "firstMonth": "1999-12",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "SAN.PA",
@@ -1440,7 +1440,7 @@
       "file": "VAGF.DE.json",
       "adjustedAvailable": true,
       "firstMonth": "2019-07",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "VEA",
@@ -1660,7 +1660,7 @@
       "file": "VZ.json",
       "adjustedAvailable": true,
       "firstMonth": "1999-12",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "WEBN.DE",
