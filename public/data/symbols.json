@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:06:27.897Z",
+  "generatedAt": "2026-12-08T16:47:45.115Z",
   "symbols": [
     {
       "symbol": "AAPL",
@@ -285,7 +285,7 @@
       "file": "CNDX.L.json",
       "adjustedAvailable": true,
       "firstMonth": "2010-10",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "COIN",
@@ -516,7 +516,7 @@
       "file": "GLD.json",
       "adjustedAvailable": true,
       "firstMonth": "2004-12",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "GM",
@@ -571,7 +571,7 @@
       "file": "HEAL.DE.json",
       "adjustedAvailable": true,
       "firstMonth": "2021-02",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "HON",
@@ -1220,7 +1220,7 @@
       "file": "SLV.json",
       "adjustedAvailable": true,
       "firstMonth": "2006-05",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "SMH",
@@ -1330,7 +1330,7 @@
       "file": "SXRV.DE.json",
       "adjustedAvailable": true,
       "firstMonth": "2010-06",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "T",
@@ -1352,7 +1352,7 @@
       "file": "TLT.json",
       "adjustedAvailable": true,
       "firstMonth": "2002-08",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "TMO",
@@ -1781,7 +1781,7 @@
       "file": "XLK.json",
       "adjustedAvailable": true,
       "firstMonth": "1999-12",
-      "lastMonth": "2026-11"
+      "lastMonth": "2026-12"
     },
     {
       "symbol": "XLV",
